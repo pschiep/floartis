@@ -8,13 +8,55 @@
       name="description"
       content="Floartis ontwerpt tijdloze, klimaatrobuuste buitenruimtes. Van stadstuin en villatuin tot openbaar park en bedrijfsomgeving, in heel Vlaanderen en Brussel."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="canonical" href="https://floartis.be/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:site_name" content="Floartis landschapsarchitecten" />
+    <meta property="og:title" content="Floartis — Landschapsarchitecten" />
+    <meta
+      property="og:description"
+      content="Floartis ontwerpt tijdloze, klimaatrobuuste buitenruimtes. Van stadstuin en villatuin tot openbaar park en bedrijfsomgeving, in heel Vlaanderen en Brussel."
+    />
+    <meta property="og:url" content="https://floartis.be/" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LandscapeArchitect",
+        "@id": "https://floartis.be/#studio",
+        "name": "Floartis landschapsarchitecten",
+        "url": "https://floartis.be/",
+        "image": "https://floartis.be/img/site/logoLandscape.png",
+        "email": "info@floartis.be",
+        "vatID": "BE1040095861",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Houwstraat 95",
+          "postalCode": "2580",
+          "addressLocality": "Beerzel",
+          "addressRegion": "Antwerpen",
+          "addressCountry": "BE"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.0735308,
+          "longitude": 4.6614212
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Houwstraat+95%2C+2580+Beerzel",
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "Vlaanderen" },
+          { "@type": "AdministrativeArea", "name": "Brussel" }
+        ],
+        "sameAs": ["https://www.linkedin.com/in/nathalie-schiepers-5635109a/"],
+        "founder": {
+          "@type": "Person",
+          "name": "Nathalie Schiepers",
+          "email": "info@floartis.be",
+          "sameAs": "https://www.linkedin.com/in/nathalie-schiepers-5635109a/"
+        }
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#inhoud">Ga naar de inhoud</a>
@@ -22,10 +64,10 @@
       <div class="container header-inner">
         <a class="logo" href="index.html">
           <img
-            src="img/site/logo.png"
+            src="img/site/logoLandscape.png"
             alt="Floartis landschapsarchitecten"
-            width="896"
-            height="1200"
+            width="1792"
+            height="592"
           />
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -169,8 +211,15 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <p class="footer-brand">Floartis</p>
-          <p>Landschapsarchitecten<br />Waar natuur en architectuur samenvloeien.</p>
+          <a class="footer-logo" href="index.html">
+            <img
+              src="img/site/logoPortret.png"
+              alt="Floartis landschapsarchitecten"
+              width="707"
+              height="845"
+            />
+          </a>
+          <p>Waar natuur en architectuur samenvloeien.</p>
         </div>
         <nav aria-label="Footer">
           <ul>
@@ -178,11 +227,24 @@
             <li><a href="diensten.html">Diensten</a></li>
             <li><a href="projecten.html">Projecten</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
           </ul>
         </nav>
-        <div>
-          <p>Heel Vlaanderen &amp; Brussel</p>
+        <div class="footer-meta">
+          <address>
+            Houwstraat 95<br />
+            2580 Beerzel
+          </address>
           <p><a href="mailto:info@floartis.be">info@floartis.be</a></p>
+          <p>
+            <a class="linkedin" href="https://www.linkedin.com/in/nathalie-schiepers-5635109a/" rel="me noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.84v2.12h.05c.53-1.01 1.84-2.08 3.79-2.08 4.06 0 4.81 2.67 4.81 6.15V24h-4v-7.71c0-1.84-.03-4.21-2.56-4.21-2.56 0-2.95 2-2.95 4.07V24h-4V8.5z" />
+              </svg>
+              LinkedIn
+            </a>
+          </p>
+          <p>Heel Vlaanderen &amp; Brussel</p>
         </div>
       </div>
     </footer>
