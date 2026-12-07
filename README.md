@@ -1,4 +1,4 @@
-# Floartis — Inhoud, pagina's en technische eisen
+# Floartis landschapsarchitecten — Inhoud, pagina's en technische eisen
 
 ## 4. Inhoudelijke Richtlijnen & Belgische Vakterminologie
 
