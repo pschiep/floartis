@@ -713,6 +713,20 @@ address {
   font-style: normal;
 }
 
+.studio-address {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 40%);
+  align-items: center;
+  gap: 1rem;
+}
+
+.studio-address img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
 .contact-links {
   display: grid;
   gap: 0.4rem;
