@@ -33,4 +33,4 @@ Houd exact deze structuur aan zodat alles direct werkt op GitHub Pages:
 ```
 
 ## 3. Contact
-Het enige e-mailadres op de website is `info@floartis.be`. Gebruik `nathalie@floartis.be` nergens: niet in de tekst, mailto-links, het formulier of gestructureerde data.
+Het enige e-mailadres op de website is `info@floartis.be` in de tekst, mailto-links, het formulier of gestructureerde data.
